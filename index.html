@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>朗雲國際 廣告月報 202611</title>
+<meta name="claude:search" content="螺絲與 PCB 零件供應商的每月廣告報表，以分頁切換預算花費、總覽、Google 關鍵字與 YouTube。含每月成效、地區表現、關鍵字 TOP10 本月與上月對照、成效說明，可排序表格、搜尋關鍵字。白底黑字配銅色長條。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@600;800&family=Instrument+Sans:wght@400;600&family=Noto+Sans+TC:wght@400;700;900&display=swap">
+<style>
+/* 朗雲國際 monthly report: same layout as the 亞梭 monthly template; white ground, graphite ink, copper marks (PCB / fasteners) */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#14171a);--ink:light-dark(#1d2226,#eef0f1);--mute:light-dark(#596067,#a2a9af);--line:light-dark(#e2e5e8,#2e3439);--acc:#c9783c;--hot:light-dark(#b3420f,#ff9a5c);--soft:light-dark(#fbefe5,#33261b);--two:light-dark(#1d2226,#eef0f1)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Instrument Sans","Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;overflow-x:clip}
+.band{padding:clamp(20px,3vw,44px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.disp,h1,h2,.kpi dd{font-family:"Sofia Sans Condensed","Noto Sans TC",sans-serif;font-weight:800;letter-spacing:-.01em}
+.top{border-bottom:3px solid var(--ink);padding-bottom:14px}
+.ttl{display:flex;align-items:center;gap:.35em;margin:0 0 8px}
+.logo{height:1.15em;width:1.15em;border-radius:14%;object-fit:cover;flex:none}
+.per{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px}.per .meta{margin:0;font-size:17px;flex:1 1 auto}
+.meta{color:var(--mute);font-size:15px;margin:0 0 4px}
+h1{font-size:clamp(32px,4.6vw,56px);line-height:1.05;margin:0;text-wrap:balance}
+.lead{font-size:clamp(19px,2vw,24px);line-height:1.3;margin:10px 0 0;max-width:60ch;font-weight:700}
+.lead b{color:var(--hot);white-space:nowrap}
+.brand{display:flex;flex-direction:column;align-items:flex-end;gap:10px}
+.brand img{height:46px;width:auto;background:#fff;border-radius:4px;padding:2px 4px}
+.btn{font:inherit;font-size:15px;min-height:44px;padding:0 18px;border:1px solid var(--ink);background:var(--ink);color:var(--bg);border-radius:999px;cursor:pointer}
+.btn:focus-visible,.tab:focus-visible,th button:focus-visible,input:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.btn.ghost{background:none;color:var(--ink);margin-top:12px}
+#dlMsg{font-size:13px;color:var(--mute);min-height:1em}
+.tabs{display:flex;gap:4px;overflow-x:auto;border-bottom:1px solid var(--line);margin-top:4px;position:sticky;top:0;background:var(--bg);z-index:3}
+.tab{flex:none;font:inherit;font-size:16px;font-weight:700;min-height:48px;padding:0 18px;border:0;border-bottom:3px solid transparent;background:none;color:var(--mute);cursor:pointer}
+.tab[aria-selected=true]{color:var(--ink);border-bottom-color:var(--acc);border-bottom-width:4px}
+.pane[hidden]{display:none}
+h2{font-size:clamp(22px,2.4vw,28px);line-height:1.15;margin:34px 0 12px}
+h3{font-size:17px;margin:22px 0 8px}
+.kpis{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));margin-top:16px;border-top:1px solid var(--line)}
+.kpi{padding:14px 14px 14px 0;border-bottom:1px solid var(--line);margin:0}
+.kpi dt{font-size:14px;color:var(--mute)}
+.kpi dd{margin:2px 0 0;font-size:clamp(24px,2.6vw,34px);line-height:1.1;white-space:nowrap}
+.kpi dd.pv{font:400 13px/1.4 "Instrument Sans","Noto Sans TC",sans-serif;letter-spacing:0;color:var(--mute)!important}
+.t10 .n{width:2em;color:var(--mute)}.trio .hb{font-size:13px}
+.kpi.hi dd{color:var(--hot)}
+.scroll{overflow-x:auto;border-top:2px solid var(--ink)}
+table{border-collapse:collapse;width:100%;table-layout:auto;font-variant-numeric:tabular-nums;font-size:15px}
+th,td{padding:9px 5px;border-bottom:1px solid var(--line);text-align:center;white-space:nowrap}
+th{font-size:13px;color:var(--mute);font-weight:600;vertical-align:bottom;white-space:nowrap}
+th button{font:inherit;color:inherit;background:none;border:0;padding:4px 2px;cursor:pointer;min-height:36px}
+th button[data-dir]::after{content:attr(data-dir);color:var(--hot);margin-left:2px}
+td{overflow:visible;text-overflow:clip}td.t,th.t{text-align:left;white-space:nowrap}
+tr.tot td{font-weight:700;background:var(--soft)}
+td.g{color:var(--mute)}
+.bars{display:grid;gap:12px;margin-top:6px}
+.bar{display:grid;grid-template-columns:8em minmax(0,1fr);gap:4px 14px;align-items:center}
+.bar .lb{font-weight:700;font-size:15px}
+.bar .tr{display:grid;gap:3px}.bar .tr>div{display:flex;align-items:center;gap:8px}
+.bar i{display:block;flex:none;height:12px;background:var(--acc);min-width:2px}
+.bar i.b{background:var(--two)}
+.bar span{font-size:13px;color:var(--mute);white-space:nowrap}
+.legend{display:flex;gap:18px;font-size:13px;color:var(--mute);margin:0 0 8px}
+.legend i{display:inline-block;width:12px;height:12px;vertical-align:-1px;margin-right:6px;background:var(--acc)}
+.legend i.b{background:var(--two)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:12px 36px}
+.top10 ol{margin:0;padding:0;list-style:none;border-top:2px solid var(--ink)}
+.top10 li{display:grid;grid-template-columns:2em minmax(0,1fr) auto;gap:8px;padding:8px 0;border-bottom:1px solid var(--line);font-size:15px}
+.top10 li b{color:var(--hot)}.top10 li small{color:var(--mute);display:block;font-size:13px}
+.top10 li em{font-style:normal;font-weight:700;white-space:nowrap}
+.note{border-left:4px solid var(--acc);padding:6px 0 6px 16px;margin:8px 0 0;}
+.note p{margin:0 0 8px}
+.search{font:inherit;font-size:16px;min-height:44px;padding:0 12px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);width:min(100%,320px);margin-bottom:10px}
+
+footer{color:var(--mute);font-size:13px;border-top:1px solid var(--line);margin-top:40px;padding-top:12px}
+@media(max-width:900px){.kpis{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:600px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.top{grid-template-columns:1fr}.brand{align-items:flex-start;flex-direction:row}.bar{grid-template-columns:1fr}table{font-size:13px}}
+@media print{.tabs,.btn{display:none}.pane[hidden]{display:block}}
+.subs{display:flex;gap:6px;flex-wrap:wrap;margin:22px 0 4px}
+.sub{font:inherit;font-size:15px;min-height:40px;padding:0 16px;border:1px solid var(--line);border-radius:999px;background:none;color:var(--ink);cursor:pointer}
+.sub[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.sp[hidden]{display:none}
+.subs.in .sub{min-height:36px;font-size:14px}
+.note textarea{width:100%;min-height:9em;font:inherit;line-height:1.6;padding:8px;border:1px solid var(--acc);border-radius:6px}
+.editbar{position:sticky;bottom:0;background:var(--soft);padding:10px 0;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.btn.sm{min-height:36px;font-size:14px}
+.editbar[hidden],#editwrap[hidden]{display:none}
+.shots{list-style:none;margin:24px 0 28px;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:28px 20px;align-items:start}
+.shots li{margin:0;max-width:340px;display:grid;grid-row:span 2;grid-template-rows:subgrid;row-gap:8px;align-items:start}.shots li>div{align-self:end}.shots img{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:8px;background:#fff}
+.shots b{display:block;font-size:14px;line-height:1.35;overflow-wrap:anywhere}.shots small{display:block;font-size:12px;color:var(--mute)}
+@media(max-width:600px){.shots{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 12px}.shots b{font-size:13px}}
+@media print{.shots{grid-template-columns:repeat(5,minmax(0,1fr));gap:12px 10px;margin:8px 0 12px}.shots li{break-inside:avoid}.shots b{font-size:10px}.shots small{font-size:9px}}
+.trio{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px 32px;margin-top:8px}
+.trio h3{margin:10px 0 6px}
+.hb{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:7px 12px;align-items:center;font-size:14px;font-variant-numeric:tabular-nums}
+.hb .r{display:flex;align-items:center;gap:8px}.hb i{display:block;flex:none;height:14px;background:var(--acc);border-radius:0 3px 3px 0}
+.hb .r span{color:var(--mute);white-space:nowrap}.hb .mx{font-weight:700}.hb .r span.mx{color:var(--ink)}
+.trio table{font-size:14px}.trio td.t{white-space:normal;overflow-wrap:anywhere}
+.pics{display:flex;flex-wrap:wrap;gap:28px;align-items:flex-start;break-inside:avoid}.pics figure{margin:0;flex:0 1 auto}.pics img{display:block;height:clamp(300px,42vw,520px);max-width:100%;width:auto;object-fit:contain;border:1px solid var(--line);border-radius:8px;background:#fff}.pics figcaption{font-size:14px;color:var(--mute);margin-top:6px}
+.t10{border-top:2px solid var(--ink);font-size:13px}.t10 th,.t10 td{padding:7px 3px}.t10 th{font-size:12px}.t10 td.t{white-space:normal;overflow-wrap:anywhere;font-weight:600}.t10 small{display:block;font-size:12px;font-weight:400;color:var(--mute)}.t10 .k{font-weight:700}#kwtop{grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:12px 28px}@media print{#kwtop{grid-template-columns:repeat(3,minmax(0,1fr))}#kwtop>div{break-inside:avoid}}
+.hrow{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 16px}.hrow .btn{margin:0}.plain.folded tr.old{display:none}@media print{.fold{display:none}}.plain td.sub1{padding-left:1.6em;color:var(--mute)}.plain td.t{white-space:nowrap}
+.tip{color:var(--mute);font-size:14px;margin:18px 0 0}
+@media print{.trio{grid-template-columns:repeat(3,minmax(0,1fr))}.trio>div{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="band"><div class="wrap">
+  <header class="top">
+    <h1 class="ttl"><span id="ttl">朗雲國際 廣告月報</span></h1>
+    <div class="per"><p class="meta" id="period"></p></div>
+  </header>
+  <nav class="tabs" role="tablist" aria-label="報表分頁">
+    <button class="tab" role="tab" data-t="all">總覽</button>
+    <button class="tab" role="tab" data-t="sem">Google 關鍵字</button>
+    <button class="tab" role="tab" data-t="yt">YouTube</button>
+    <button class="tab" role="tab" data-t="budget">預算花費</button>
+  </nav>
+  <main>
+    <section class="pane" id="all"></section>
+    <section class="pane" id="sem"></section>
+    <section class="pane" id="yt"></section>
+    <section class="pane" id="budget"></section>
+    <div id="editwrap" hidden><button class="btn ghost sm" type="button" id="editOpen">編輯廣告成效說明</button></div>
+    <div class="editbar" id="editbar" hidden><span id="editMsg">編輯模式：每一行為一段說明。</span><button class="btn sm" type="button" id="editSave">儲存</button><button class="btn ghost sm" type="button" id="editCancel" style="margin:0">取消</button></div>
+  </main>
+</div></div>
+<script id="previews" type="application/json">{}</script>
+<script id="data" type="application/json">{"client": "朗雲國際", "kind": "月報", "period": "2026/11/01–11/30", "label": "202611", "sem": {"groups": [{"grp": "Fastening Solutions", "camp": "產品字", "imp": 584, "clk": 21, "cost": 4400.83, "conv": 0}, {"grp": "Hardware Accessory", "camp": "產品字", "imp": 232, "clk": 13, "cost": 2544.99, "conv": 0}, {"grp": "PCB Solution", "camp": "產品字", "imp": 1415, "clk": 65, "cost": 6229.93, "conv": 1}, {"grp": "轉換字+需求字", "camp": "轉換字+需求字", "imp": 940, "clk": 65, "cost": 5002.61, "conv": 0}, {"grp": "品牌+產品大類", "camp": "競品字", "imp": 0, "clk": 0, "cost": 0, "conv": 0}, {"grp": "競品字", "camp": "競品字", "imp": 312, "clk": 17, "cost": 994.5, "conv": 0}], "keywords": [{"camp": "轉換字+需求字", "grp": "轉換字+需求字", "kw": "Precision Mechanical Parts", "imp": 539, "clk": 40, "cost": 3071.08, "conv": 0}, {"camp": "產品字", "grp": "PCB Solution", "kw": "PCB Standoffs", "imp": 826, "clk": 38, "cost": 3662.18, "conv": 0}, {"camp": "競品字", "grp": "競品字", "kw": "Flange Bolts", "imp": 307, "clk": 17, "cost": 994.5, "conv": 0}, {"camp": "轉換字+需求字", "grp": "轉換字+需求字", "kw": "Machine Screws", "imp": 237, "clk": 15, "cost": 1181.92, "conv": 0}, {"camp": "轉換字+需求字", "grp": "轉換字+需求字", "kw": "mechanical fasteners", "imp": 164, "clk": 10, "cost": 749.61, "conv": 0}, {"camp": "產品字", "grp": "Fastening Solutions", "kw": "metal fasteners", "imp": 246, "clk": 9, "cost": 2224.16, "conv": 0}, {"camp": "產品字", "grp": "Fastening Solutions", "kw": "Bolts", "imp": 184, "clk": 7, "cost": 1332.56, "conv": 0}, {"camp": "產品字", "grp": "Hardware Accessory", "kw": "bolt and nut assortment", "imp": 140, "clk": 7, "cost": 1039.36, "conv": 0}, {"camp": "產品字", "grp": "PCB Solution", "kw": "Surface Mount Technology", "imp": 211, "clk": 6, "cost": 586.23, "conv": 0}, {"camp": "產品字", "grp": "Fastening Solutions", "kw": "threaded inserts", "imp": 141, "clk": 5, "cost": 844.11, "conv": 0}, {"camp": "產品字", "grp": "PCB Solution", "kw": "Weld nuts", "imp": 87, "clk": 5, "cost": 450.08, "conv": 0}, {"camp": "產品字", "grp": "Hardware Accessory", "kw": "industrial screw", "imp": 86, "clk": 4, "cost": 848.28, "conv": 0}, {"camp": "產品字", "grp": "PCB Solution", "kw": "pcb solution", "imp": 64, "clk": 4, "cost": 391.82, "conv": 0}, {"camp": "產品字", "grp": "PCB Solution", "kw": "smt solder", "imp": 43, "clk": 3, "cost": 290.77, "conv": 1}, {"camp": "產品字", "grp": "PCB Solution", "kw": "die cast", "imp": 34, "clk": 2, "cost": 197.58, "conv": 0}, {"camp": "產品字", "grp": "PCB Solution", "kw": "spring lock fastener", "imp": 22, "clk": 2, "cost": 195.39, "conv": 0}, {"camp": "產品字", "grp": "PCB Solution", "kw": "pcb SMT", "imp": 16, "clk": 2, "cost": 182.41, "conv": 0}, {"camp": "產品字", "grp": "Hardware Accessory", "kw": "manufacturing solution", "imp": 6, "clk": 2, "cost": 657.35, "conv": 0}, {"camp": "產品字", "grp": "PCB Solution", "kw": "smt soldering", "imp": 39, "clk": 1, "cost": 98.49, "conv": 0}, {"camp": "產品字", "grp": "PCB Solution", "kw": "locking pin", "imp": 13, "clk": 1, "cost": 75.6, "conv": 0}, {"camp": "產品字", "grp": "PCB Solution", "kw": "wave solder", "imp": 8, "clk": 1, "cost": 99.38, "conv": 0}, {"camp": "產品字", "grp": "PCB Solution", "kw": "pcb surface mount components", "imp": 37, "clk": 0, "cost": 0, "conv": 0}, {"camp": "產品字", "grp": "PCB Solution", "kw": "Enclosures", "imp": 14, "clk": 0, "cost": 0, "conv": 0}, {"camp": "產品字", "grp": "Fastening Solutions", "kw": "nuts and bolts supply", "imp": 8, "clk": 0, "cost": 0, "conv": 0}, {"camp": "競品字", "grp": "競品字", "kw": "Socket Head Cap Screws", "imp": 5, "clk": 0, "cost": 0, "conv": 0}, {"camp": "產品字", "grp": "Fastening Solutions", "kw": "bevel gear", "imp": 3, "clk": 0, "cost": 0, "conv": 0}, {"camp": "產品字", "grp": "Fastening Solutions", "kw": "Gears", "imp": 1, "clk": 0, "cost": 0, "conv": 0}, {"camp": "產品字", "grp": "Fastening Solutions", "kw": "pinion gear", "imp": 1, "clk": 0, "cost": 0, "conv": 0}, {"camp": "產品字", "grp": "PCB Solution", "kw": "pcb spacer", "imp": 1, "clk": 0, "cost": 0, "conv": 0}], "prevtop": {"imp": [["PCB Standoffs", 609], ["Precision Mechanical Parts", 413], ["Flange Bolts", 320], ["Surface Mount Technology", 297], ["Machine Screws", 209], ["Socket Head Cap Screws", 181], ["die cast", 174], ["Enclosures", 159], ["threaded inserts", 155], ["self-clinching fasteners", 140]], "clk": [["Precision Mechanical Parts", 27], ["PCB Standoffs", 26], ["Flange Bolts", 18], ["Machine Screws", 18], ["Enclosures", 12], ["Surface Mount Technology", 11], ["self-clinching fasteners", 9], ["shoulder bolts", 9], ["Socket Head Cap Screws", 8], ["threaded inserts", 7]], "conv": []}, "note": ["1. 關鍵字廣告整體曝光3,483次、導入181個流量、CTR 5.20%(上個月CTR 5.27%)、CPC $105.93(上個月CPC $97.2)，帶進1筆轉換", "2. 【Hardware Accessory】相關字持續有較高的搜尋量和點擊，CPC也較高", "不過本月帶進轉換的反而是【PCB Solution】smt solder，這個字一直以來搜尋量都不多，也是第一次帶進轉換", "但其點閱率一直在6-7%左右，顯示算是高度相關和高意願的關鍵字"]}, "yt": {"rows": [{"grp": "搜尋字詞", "camp": "影片觀看", "imp": 1755, "view": 578, "cost": 1153.03}, {"grp": "網站訪客類似受眾", "camp": "影片觀看", "imp": 1912, "view": 649, "cost": 1238.02}], "note": ["影片活動剛開始投放沒多久，目前受眾尚在聚焦中，觀看率大約33%左右、CPV會儘量控制在$2以下"]}, "all": {"months": [{"name": "2026/1月", "imp": 8499, "clk": 472, "cost": 23569.66, "conv": 1}, {"name": "2026/2月", "imp": 9465, "clk": 610, "cost": 29080.45, "conv": 0}, {"name": "2026/3月", "imp": 8604, "clk": 522, "cost": 24327.49, "conv": 0}, {"name": "2026/4月", "imp": 8372, "clk": 480, "cost": 23054.8, "conv": 0}, {"name": "2026/5月", "imp": 5236, "clk": 237, "cost": 12091.81, "conv": 1}, {"name": "2026/6月", "imp": 3759, "clk": 168, "cost": 16346.33, "conv": 1}, {"name": "2026/7月", "imp": 4483, "clk": 190, "cost": 22117.5, "conv": 0}, {"name": "2026/8月", "imp": 6441, "clk": 298, "cost": 24925, "conv": 1}, {"name": "2026/9月", "imp": 4518, "clk": 236, "cost": 21392.84, "conv": 1}, {"name": "2026/10月", "imp": 3493, "clk": 184, "cost": 17885.54, "conv": 0}, {"name": "2026/11月", "imp": 3483, "clk": 181, "cost": 19172.86, "conv": 1}], "region": [{"name": "加利福尼亞, 美國", "imp": 2387, "clk": 48, "cost": 7511.78, "conv": 0}, {"name": "德克薩斯, 美國", "imp": 1606, "clk": 39, "cost": 3963.57, "conv": 0}, {"name": "俄亥俄, 美國", "imp": 635, "clk": 16, "cost": 1446.07, "conv": 0}, {"name": "喬治亞, 美國", "imp": 548, "clk": 8, "cost": 1209.85, "conv": 0}, {"name": "密西根, 美國", "imp": 542, "clk": 12, "cost": 1600.3, "conv": 0}, {"name": "蒙特雷, 新萊昂州, 墨西哥", "imp": 474, "clk": 32, "cost": 2675.5, "conv": 0}, {"name": "瓜達拉哈拉, 哈利斯科州, 墨西哥", "imp": 434, "clk": 23, "cost": 2110.87, "conv": 0}, {"name": "麻薩諸塞州, 美國", "imp": 379, "clk": 7, "cost": 635.2, "conv": 1}, {"name": "鳳凰城, 亞利桑那, 美國", "imp": 145, "clk": 2, "cost": 410.77, "conv": 0}], "tip": "2026/1月 數據包含 2025/12/23–12/31。"}, "budget": {"contract": ["agt-TW-20250616-0003-02", 298137, 360000.4275], "spend": [["1223-0131", 23570, null, 23570], ["0201-0228", 29080, null, 29080], ["0301-0331", 24327, null, 24327], ["0401-0430", 23055, null, 23055], ["0501-0531", 12092, null, 12092], ["0601-0630", 16346, null, 16346], ["0701-0731", 22118, null, 22118], ["0801-0831", 24925, null, 24925], ["0901-0930", 21393, null, 21393], ["1001-1031", 17886, null, 17886], ["1101-1130", 19173, 2391, 21564]], "sum": [["合約預算", 298137, 360000.4275], ["累計花費", 236356, 285399.87], ["合約餘額", 61781, 74600.5575]], "invoice": [["2025-12月", 30000, "已付款", "已開立"], ["2026-1月", 30000, "已付款", "已開立"], ["2026-2月", 30000, "已付款", "已開立"], ["2026-3月", 30000, "已付款", "已開立"], ["2026-4月", 30000, "已付款", "已開立"], ["2026-5月", 30000, "已付款", "已開立"], ["2026-6月", 30000, "已付款", "已開立"], ["2026-7月", 30000, "已付款", "已開立"], ["2026-8月", 30000, "已付款", "已開立"], ["2026-9月", 30000, "已付款", "已開立"], ["2026-10月", 30000, "已付款", "已開立"], ["2026-11月", 30000, "", "已開立"]]}}</script>
+<script id="edits" type="application/json">{}</script>
+<script>
+{
+const D=JSON.parse(document.getElementById('data').textContent);
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const dv=(a,b)=>b?a/b:null;
+const F={
+  int:v=>v==null?'–':Math.round(v).toLocaleString('zh-TW'),
+  dec:v=>v==null?'–':(Math.round(v*100)/100).toLocaleString('zh-TW',{maximumFractionDigits:2}),
+  pct:v=>v==null?'–':(v*100).toFixed(2)+'%',
+  nt:v=>v==null?'–':(v<=-.5?'-$':'$')+Math.abs(Math.round(v)).toLocaleString('zh-TW'),
+  nt2:v=>v==null?'–':'$'+v.toLocaleString('zh-TW',{minimumFractionDigits:2,maximumFractionDigits:2}),
+  x:v=>v==null?'–':v.toFixed(2),
+};
+// metric definitions: label, getter(row), format
+const M={
+  cost:['花費',r=>r.cost,'nt'],imp:['曝光',r=>r.imp,'int'],clk:['點擊',r=>r.clk,'int'],
+  ctr:['點閱率',r=>dv(r.clk,r.imp),'pct'],cpc:['CPC',r=>dv(r.cost,r.clk),'nt2'],cpm:['CPM',r=>dv(r.cost*1000,r.imp),'nt2'],
+  conv:['轉換',r=>r.conv,'dec'],buy:['網站購買',r=>r.conv,'dec'],cvr:['轉換率',r=>dv(r.conv,r.clk),'pct'],
+  cpa:['CPA',r=>dv(r.cost,r.conv),'nt'],val:['轉換價值',r=>r.val,'nt'],roas:['ROAS',r=>dv(r.val,r.cost),'x'],
+  atc:['加入購物車',r=>r.atc,'int'],lead:['問卷',r=>r.lead,'int'],lcpa:['CPA',r=>dv(r.cost,r.lead),'nt'],
+  eng:['互動',r=>r.eng,'int'],er:['互動率',r=>dv(r.eng,r.imp),'pct'],cpe:['CPE',r=>dv(r.cost,r.eng),'nt2'],
+  croas:['ROAS（轉換廣告）',r=>dv(r.val,r.ccost),'x'],ccpa:['CPA（轉換廣告）',r=>dv(r.ccost,r.conv),'nt'],lccpa:['CPA（問卷廣告）',r=>dv(r.lcost,r.lead),'nt'],
+  other:['其他互動',r=>r.other,'int'],
+  view:['觀看',r=>r.view,'int'],vr:['觀看率',r=>dv(r.view,r.imp),'pct'],cpv:['CPV',r=>dv(r.cost,r.view),'nt2'],
+  allc:['所有轉換',r=>r.allc,'int'],
+  nav:['導航',r=>r.nav,'int'],ncpa:['導航 CPA',r=>dv(r.cost,r.nav),'nt2'],nvr:['導航轉換率',r=>dv(r.nav,r.clk),'pct'],visit:['造訪網站',r=>r.visit,'int'],
+  mbuy:['網站購買',r=>r.mbuy,'dec'],mval:['網站購買值',r=>r.mval,'nt'],
+};
+const KS=['view','clk','imp','cost','conv','val','atc','lead','eng','nav','visit','other','allc','mbuy','mval'];
+const has=(rows,k)=>rows.some(r=>r[k]);
+const sum=rows=>{const o={};for(const k of KS)o[k]=rows.reduce((a,r)=>a+(r[k]||0),0);return o};
+const val=(k,r)=>M[k][1](r);const fmt=(k,v)=>(typeof v==="number"&&isNaN(v))?"–":F[M[k][2]](v);
+const kpis=(ks,r,hi=[],prev)=>`<dl class="kpis" style="--n:${ks.length>8?5:ks.length>5?4:ks.length}">${ks.map(k=>`<div class="kpi${hi.includes(k)?' hi':''}"><dt>${M[k][0]}</dt><dd>${fmt(k,val(k,r))}</dd>${prev?`<dd class="pv">上月 ${fmt(k,val(k,prev))}</dd>`:''}</div>`).join('')}</dl>`;
+let E={};try{E=JSON.parse(document.getElementById('edits').textContent||'{}')}catch(e){}
+const notes=k=>`<h2>廣告成效說明</h2><div class="note" data-nk="${k}"></div>`;
+const noteText=k=>E[k]!=null?E[k]:(D[k]?.note||[]).join('\n');
+let editing=false;
+const drawNotes=()=>document.querySelectorAll('.note[data-nk]').forEach(el=>{const k=el.dataset.nk,t=noteText(k);
+  el.innerHTML=editing?`<textarea data-nk="${k}" aria-label="廣告成效說明">${esc(t)}</textarea>`:(t.trim()?t.split('\n').filter(x=>x.trim()).map(x=>`<p>${esc(x)}</p>`).join(''):'<p style="color:var(--mute)">（尚無說明）</p>')});
+
+// sortable table: lead columns [{k,label,w}], metric keys; total row on top
+let TID=0;const TB={};
+function table(lead,ks,rows,{total=true,group=false}={}){
+  const id='t'+(++TID);TB[id]={lead,ks,rows,total,group,sk:null,dir:1};
+  return `<div class="scroll"><table id="${id}"></table></div>`;
+}
+function drawTable(id){
+  const T=TB[id],el=document.getElementById(id);let rows=T.rows.slice();
+  if(T.filter){const q=T.filter.toLowerCase();rows=rows.filter(r=>T.lead.some(c=>String(r[c.k]||'').toLowerCase().includes(q)))}
+  if(T.sk){const g=r=>T.lead.find(c=>c.k===T.sk)?String(r[T.sk]||''):(val(T.sk,r)??-Infinity);rows.sort((a,b)=>{const x=g(a),y=g(b);return (typeof x==='string'?x.localeCompare(y,'zh-Hant'):x-y)*T.dir})}
+  const lw=T.lead.reduce((a,c)=>a+parseFloat(c.w||'14'),0);el.style.minWidth=(lw+T.ks.length*5.2)+'em';
+  const cg='';
+  const hd=`<thead><tr>${T.lead.map(c=>`<th class="t"><button data-k="${c.k}"${T.sk===c.k?` data-dir="${T.dir>0?'↑':'↓'}"`:''}>${c.label}</button></th>`).join('')}${T.ks.map(k=>`<th><button data-k="${k}"${T.sk===k?` data-dir="${T.dir>0?'↑':'↓'}"`:''}>${M[k][0]}</button></th>`).join('')}</tr></thead>`;
+  const tot=T.total?`<tr class="tot"><td class="t" colspan="${T.lead.length}">總計</td>${T.ks.map(k=>`<td>${fmt(k,val(k,sum(T.rows)))}</td>`).join('')}</tr>`:'';
+  let prev=null;
+  if(T.lim&&!T.open)rows=rows.slice(0,T.lim);
+  const body=rows.map(r=>{const same=T.group&&!T.sk&&r[T.lead[0].k]===prev;prev=r[T.lead[0].k];
+    return `<tr>${T.lead.map((c,i)=>`<td class="t${i===0&&same?' g':''}" title="${esc(r[c.k])}">${i===0&&same?'':esc(r[c.k])}</td>`).join('')}${T.ks.map(k=>`<td>${fmt(k,val(k,r))}</td>`).join('')}</tr>`}).join('');
+  el.innerHTML=cg+hd+`<tbody>${tot}${body}</tbody>`;
+  const mb=document.getElementById(id+'m');if(mb){mb.hidden=!T.lim||T.rows.length<=T.lim||!!T.filter;mb.textContent=T.open?'收合':`顯示全部 ${T.rows.length} 個關鍵字`}
+}
+document.addEventListener('click',e=>{const b=e.target.closest('th button');if(!b)return;const id=b.closest('table').id,T=TB[id],k=b.dataset.k;
+  if(T.sk===k){if(T.dir===-1)T.dir=1;else{T.sk=null}}else{T.sk=k;T.dir=T.lead.some(c=>c.k===k)?1:-1}drawTable(id)});
+
+const bars=(items,a,b,same=false)=>{let ma=Math.max(...items.map(x=>x[a.k]||0))||1,mb=Math.max(...items.map(x=>x[b.k]||0))||1;if(same)ma=mb=Math.max(ma,mb);
+  return `<div class="legend"><span><i></i>${a.label}</span><span><i class="b"></i>${b.label}</span></div><div class="bars">${items.map(x=>`<div class="bar"><div class="lb">${esc(x.name)}</div><div class="tr"><div><i style="width:${(x[a.k]||0)/ma*85}%"></i><span>${a.f(x[a.k])}</span></div><div><i class="b" style="width:${(x[b.k]||0)/mb*85}%"></i><span>${b.f(x[b.k])}</span></div></div></div>`).join('')}</div>`};
+
+
+// small multiples: one panel per metric, same rows in the same order, best value in bold
+const trio=(rows,ks)=>`<div class="trio">${ks.map(k=>{const v=rows.map(r=>val(k,r)||0),mx=Math.max(...v);
+  return `<div><h3>${M[k][0]}</h3><div class="hb">${rows.map((r,i)=>{const c=mx&&v[i]===mx?' class="mx"':'';return `<div${c}>${esc(r.name)}</div><div class="r"><i style="width:${mx?v[i]/mx*68:0}%"></i><span${c}>${fmt(k,v[i])}</span></div>`}).join('')}</div></div>`}).join('')}</div>`;
+// keyword TOP10 by one metric
+const top10=(rows,k)=>{const ks=[k,...['clk','imp','ctr','conv'].filter(x=>x!==k)];
+  return `<div><h3>${M[k][0]} TOP10</h3><table class="t10"><thead><tr><th class="t">關鍵字</th>${ks.map(x=>`<th>${M[x][0]}</th>`).join('')}</tr></thead><tbody>${rows.filter(r=>r[k]).sort((a,b)=>b[k]-a[k]||b.clk-a.clk).slice(0,10).map(r=>`<tr><td class="t">${esc(r.kw)}<small>${esc(r.grp)}</small></td>${ks.map((x,i)=>`<td${i?'':' class="k"'}>${fmt(x,val(x,r))}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`};
+
+const KIND=D.kind||'週報';const mon=D.period||'';
+document.title=`${D.client} 廣告${KIND} ${D.label||''}`;
+$('#ttl').textContent=`${D.client} 廣告${KIND}`;$('#period').textContent=`報表期間 ${mon.replace('–',' – ')}`;if($('#logo'))$('#logo').hidden=false;
+const subs=(id,list)=>{list=list.filter(Boolean);return `<div class="subs" role="group">${list.map((x,i)=>`<button class="sub" data-g="${id}" data-s="${i}" aria-pressed="${i===0}">${esc(x[0])}</button>`).join('')}</div>`+list.map((x,i)=>`<div class="sp" data-g="${id}" data-s="${i}"${i?' hidden':''}>${x[1]}</div>`).join('')};
+document.addEventListener('click',e=>{const b=e.target.closest('.sub');if(!b)return;const g=b.dataset.g;
+  document.querySelectorAll(`.sub[data-g="${g}"]`).forEach(x=>x.setAttribute('aria-pressed',x===b));
+  document.querySelectorAll(`.sp[data-g="${g}"]`).forEach(x=>x.hidden=x.dataset.s!==b.dataset.s)});
+const byCamp=rows=>{const m=new Map();for(const r of rows){const k=r.camp;if(!m.has(k))m.set(k,{camp:k,rows:[]});m.get(k).rows.push(r)}return [...m.values()].map(x=>({camp:x.camp,...sum(x.rows)}))};
+
+// ---------- 預算花費 ----------
+if(D.budget){
+  const B=D.budget,tb=(title,min,head,rows)=>`<h2>${title}</h2><div class="scroll"><table style="min-width:${min}em"><thead><tr>${head.map((x,i)=>`<th${i?'':' class="t"'}>${x}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr${r.tot?' class="tot"':''}>${r.c.map((v,i)=>`<td${i?'':' class="t"'}>${typeof v==='number'?F.nt(v):esc(v||'–')}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+  const add=i=>B.spend.reduce((s,r)=>s+(r[i]||0),0);
+  $('#budget').innerHTML=subs('budget',[
+    ['每月花費',tb('合約餘額',24,['項目','純廣告費','含稅服'],B.sum.map((r,i)=>({c:r,tot:i===2})))+
+      tb('每月花費',30,['廣告走期','Google 關鍵字','YouTube','廣告花費'],[...B.spend.map(r=>({c:r})),{tot:1,c:['總計',add(1),add(2),add(3)]}])+`<p class="tip">每月花費皆未含服務費與稅金。</p>`],
+    ['合約與發票',tb('合約明細',28,['合約編號','純廣告費','含稅服預算'],[{c:B.contract}])+
+      tb('發票明細',30,['開立月份','發票金額','付款狀態','開立狀態'],[...B.invoice.map(r=>({c:r})),{tot:1,c:['總計',B.invoice.reduce((s,r)=>s+r[1],0),' ',' ']}])]]);
+}
+const GK=['clk','imp','ctr','cpc','cost','conv','cvr','cpa'];
+const ST=D.sem?sum(D.sem.groups):null,YT=D.yt?sum(D.yt.rows):null;
+// ---------- 總覽 ----------
+if(D.all){
+  const md=[ST&&['Google 關鍵字',ST.imp,ST.clk,ST.cost,ST.conv],YT&&['YouTube',YT.imp,YT.view,YT.cost,null]].filter(Boolean);
+  const rw=(r,t)=>`<tr${t?' class="tot"':''}><td class="t">${r[0]}</td><td>${F.int(r[1])}</td><td>${F.int(r[2])}</td><td>${F.pct(dv(r[2],r[1]))}</td><td>${F.nt2(dv(r[3],r[2]))}</td><td>${F.nt(r[3])}</td><td>${F.dec(r[4])}</td><td>${r[4]==null?'–':F.nt(dv(t?ST.cost:r[3],r[4]))}</td><td>${r[4]==null?'–':F.pct(dv(r[4],ST.clk))}</td></tr>`;
+  const tt=['總計',...[1,2,3,4].map(i=>md.reduce((s,r)=>s+(r[i]||0),0))];
+  $('#all').innerHTML=subs('all',[
+    ['媒體成效',`<h2>媒體成效</h2><div class="scroll"><table style="min-width:50em"><thead><tr><th class="t">媒體</th>${['曝光','點擊／觀看','點閱率／觀看率','CPC／CPV','花費','轉換','CPA','轉換率'].map(x=>`<th>${x}</th>`).join('')}</tr></thead><tbody>${rw(tt,1)}${md.map(r=>rw(r)).join('')}</tbody></table></div>`+(YT?`<p class="tip">YouTube 以觀看計算；總計的 CPA 與轉換率只計算 Google 關鍵字。</p>`:'')],
+    ['每月成效',`<h2>Google 關鍵字每月成效</h2>`+table([{k:'name',label:'月份',w:'8em'}],GK,D.all.months)+(D.all.tip?`<p class="tip">${esc(D.all.tip)}</p>`:'')],
+    ['地區表現',`<h2>地區表現</h2>`+table([{k:'name',label:'地區',w:'15em'}],GK,D.all.region)+`<p class="tip">地區數據包含 Google 關鍵字${YT?'與 YouTube':''}廣告。</p>`]]);
+}
+// ---------- Google 關鍵字 ----------
+if(D.sem){
+  const G=D.sem.groups,mt=D.all?.months||[],P=mt.at(-2),pv=D.sem.prevtop;
+  const pt=k=>pv[k]?.length?`<div><h3>${M[k][0]} TOP10</h3><table class="t10"><thead><tr><th class="n">#</th><th class="t">關鍵字</th><th>${M[k][0]}</th></tr></thead><tbody>${pv[k].map((r,i)=>`<tr><td class="n">${i+1}</td><td class="t">${esc(r[0])}</td><td class="k">${F.int(r[1])}</td></tr>`).join('')}</tbody></table></div>`:'';
+  const cap=k=>top10([...D.sem.keywords],k);
+  $('#sem').innerHTML=subs('sem',[
+    ['總覽',kpis(GK,ST,['conv'],P)+notes('sem')],
+    ['廣告群組',`<h2>廣告活動成效</h2>`+table([{k:'camp',label:'廣告活動',w:'11em'}],GK,byCamp(G))+`<h2>廣告群組成效</h2>`+table([{k:'camp',label:'廣告活動',w:'10em'},{k:'grp',label:'廣告群組',w:'12em'}],GK,G,{group:true})],
+    ['關鍵字成效',`<h2>本月關鍵字 TOP10</h2><div class="cols" id="kwtop">${['clk','imp','conv'].map(cap).join('')}</div>`+(pv?`<h2>上月關鍵字 TOP10</h2><div class="cols">${['clk','imp','conv'].map(pt).join('')}</div>`:'')+
+      `<h2>關鍵字報表</h2><input class="search" id="kwq" type="search" placeholder="搜尋關鍵字或群組" aria-label="搜尋關鍵字">`+table([{k:'grp',label:'廣告群組',w:'11em'},{k:'kw',label:'關鍵字',w:'14em'}],GK,D.sem.keywords)]]);
+}
+// ---------- YouTube ----------
+if(D.yt){
+  const k=['view','imp','vr','cpv','cost'];
+  $('#yt').innerHTML=kpis(k,YT,['view'])+notes('yt')+`<h2>廣告群組成效</h2>`+table([{k:'camp',label:'廣告活動',w:'9em'},{k:'grp',label:'廣告群組',w:'12em'}],k,D.yt.rows,{group:true});
+}
+Object.keys(TB).forEach(drawTable);drawNotes();
+let art=null,SAVED=JSON.stringify(E);
+const setEdit=on=>{editing=on;$('#editbar').hidden=!on;$('#editwrap').hidden=on||!art;drawNotes()};
+$('#editOpen').addEventListener('click',()=>setEdit(true));
+$('#editCancel').addEventListener('click',()=>{E=JSON.parse(SAVED);setEdit(false)});
+document.addEventListener('input',e=>{const k=e.target.dataset?.nk;if(k&&e.target.tagName==='TEXTAREA')E[k]=e.target.value});
+$('#editSave').addEventListener('click',async()=>{const msg=$('#editMsg');msg.textContent='儲存中…';
+  try{const r=await fetch('index.html',{cache:'no-store'});if(!r.ok)throw new Error('read');const src=await r.text();
+    const json=JSON.stringify(E).replace(/</g,'\\u003c');
+    const out=src.replace(/(<script id="edits" type="application\/json">)[\s\S]*?(<\/script>)/,(m,a,b)=>a+json+b);
+    await art.publish(out);SAVED=JSON.stringify(E);msg.textContent='已儲存。';setEdit(false)}
+  catch(err){const c=String(err?.code||err?.message||err);msg.textContent=/not_writer|not_granted/.test(c)?'你沒有編輯權限，無法儲存。':/conflict/.test(c)?'頁面已被更新，請重新整理後再改。':'儲存失敗，請再試一次。'}});
+(async()=>{try{art=await window.claude?.use?.('artifact')}catch(e){art=null}if(art)$('#editwrap').hidden=false})();
+const kt=Object.keys(TB).find(id=>TB[id].lead.some(c=>c.k==='kw'));
+if(kt)$('#kwq').addEventListener('input',e=>{TB[kt].filter=e.target.value.trim();drawTable(kt)});
+// ---------- tabs ----------
+const tabs=[...document.querySelectorAll('.tab')].filter(b=>{if(D[b.dataset.t])return true;document.getElementById(b.dataset.t).remove();b.remove();return false});
+const show=t=>{if(!tabs.some(b=>b.dataset.t===t))t=tabs[0].dataset.t;tabs.forEach(b=>{const on=b.dataset.t===t;b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1;document.getElementById(b.dataset.t).hidden=!on})};
+tabs.forEach((b,i)=>{b.addEventListener('click',()=>{history.replaceState(null,'','#'+b.dataset.t);show(b.dataset.t)});
+  b.addEventListener('keydown',e=>{const d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(d){const n=tabs[(i+d+tabs.length)%tabs.length];n.focus();n.click()}})});
+addEventListener('hashchange',()=>show(location.hash.slice(1)));
+show(location.hash.slice(1));
+}
+</script>
+</body>
+</html>
